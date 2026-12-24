@@ -290,7 +290,7 @@ function renderPage(history) {
   <script src="/assets/js/analytics.js"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="INDEX:80 Registry — weekly public Cardano ecosystem snapshots with downloadable JSON, SHA-256 fingerprints and independently verifiable Cardano proofs.">
+  <meta name="description" content="INDEX:80 Registry — public Cardano ecosystem snapshots with downloadable JSON, SHA-256 fingerprints and independently verifiable Cardano proofs.">
   <title>Registry — INDEX:80 / CARDANO</title>
   <link rel="canonical" href="https://index80.com/registry/">
   <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
@@ -371,7 +371,7 @@ ${renderNavLinks('/registry/', '      ')}
           <i aria-hidden="true">→</i>
           <article><span>04</span><h3>CARDANO PROOF</h3><p>The fingerprint is recorded on Cardano and linked back here.</p></article>
         </div>
-        <div class="registry-cadence"><strong>PLANNED CADENCE: WEEKLY</strong><span>Snapshot preparation can be automated. Cardano signing always requires manual wallet approval.</span></div>
+        <div class="registry-cadence"><strong>SNAPSHOTS AS NEEDED</strong><span>Snapshot preparation can be automated. Cardano signing always requires manual wallet approval.</span></div>
       </div>
     </section>
 
