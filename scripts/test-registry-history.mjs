@@ -200,7 +200,7 @@ assert(page.includes('<section class="panel registry-process" id="registry-proce
 assert(!/<details[^>]*registry-process/.test(page), 'Publishing-process must not be a nested <details> disclosure');
 const processPanel = page.slice(page.indexOf('id="registry-process"'), page.indexOf('</section>', page.indexOf('id="registry-process"')));
 assert(!processPanel.includes('disclosure-caret') && !processPanel.includes('<summary'), 'Publishing-process must not carry a disclosure caret or summary');
-for (const step of ['LIVE REGISTRY', 'FREEZE SNAPSHOT', 'HASH + APPROVE', 'CARDANO PROOF', 'PLANNED CADENCE: WEEKLY']) assert(processPanel.includes(step), `Publishing-process lost ${step}`);
+for (const step of ['LIVE REGISTRY', 'FREEZE SNAPSHOT', 'HASH + APPROVE', 'CARDANO PROOF', 'SNAPSHOTS AS NEEDED']) assert(processPanel.includes(step), `Publishing-process lost ${step}`);
 assert(page.includes('id="registry-process-title"'), 'Publishing-process title anchor must remain intact');
 
 // VERIFY A SNAPSHOT YOURSELF is generated from the latest confirmed release.
